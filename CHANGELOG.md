@@ -1,6 +1,8 @@
 # Changelog
 
 ## [Unreleased]
+
+## [v1.5.3] – 2026-12-14
 ### Fixed
 - Add n_days to grid optimization payload to be able to scale demand ([#310](https://github.com/rl-institut/django-offgridplanner/pull/310))
 

@@ -262,6 +262,7 @@ class PreProcessor(OptimizationDataHandler):
             "nodes": nodes_df.to_dict(orient="list"),
             "grid_design": self.grid_design_dict,
             "yearly_demand": self.demand.sum(),
+            "n_days": self.project.n_days,
         }
         # validate the JSON with the schema from the simulation server
         # self.validate_json_with_server_schema(grid_opt_json, "grid", "input")

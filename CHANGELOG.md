@@ -1,6 +1,8 @@
 # Changelog
 
 ## [Unreleased]
+### Fixed
+- Fix PV data fetching for simulation periods shorter than one year ([#311](https://github.com/rl-institut/django-offgridplanner/pull/311))
 
 ## [v1.5.3] – 2026-12-14
 ### Fixed

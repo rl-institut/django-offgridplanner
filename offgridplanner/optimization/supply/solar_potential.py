@@ -76,6 +76,7 @@ def build_xarray_for_pvlib(lat, lon, dt_index):
     }
 
     df = request_weather_data(lat, lon)
+    df = df[: len(dt_index)]
     df.index = dt_index
     df.index.name = "time"
     ds = df.to_xarray()
